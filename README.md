@@ -44,3 +44,4 @@ npm run dev
 - Telegram бот интеграция
 - QR-код генерация для билетов
 # events
+# events
