@@ -45,3 +45,4 @@ npm run dev
 - QR-код генерация для билетов
 # events
 # events
+# events
